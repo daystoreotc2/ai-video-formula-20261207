@@ -1,0 +1,8 @@
+FORMULA: Milo the Orange Cat and the Rain Lantern
+CHARACTER LOCK: Milo = small orange tabby, big green eyes, blue knitted scarf. Seed 4242 + reference image in every prompt; one-page character sheet pinned.
+PROMPT TEMPLATE: '[Milo], [action], [setting], Pixar-style 3D, soft warm light, 9:16, 24fps, seed 4242'
+WORKFLOW: 1) character sheet + ref 2) storyboard 3 scenes 3) generate per scene (Kling/Runway) 4) upscale 5) edit + grade.
+SCENES: S1 Milo walks through gentle rain, lantern unlit. S2 lantern lights warm gold, rain turns to sparkles. S3 Milo shares the light with friends under one big umbrella.
+SOUND: rain loop, gentle piano, Milo's warm meow — same voice clip in every scene.
+QUALITY: 9:16, 24fps, one style, smooth motion, no flicker.
+CONSISTENCY: same seed + ref + description every scene; compare S1 and S3 frames before final export.
